@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Jonathan Power 👋
 
-<!--
-**JopoPopo/JopoPopo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **Computer Science** student at **Florida International University (Honors College)** with a passion for building intelligent systems that bridge the gap between human intent and machine execution. Currently, I serve as a **Programming Teaching Assistant** at FIU and the **Head Instructor** at Wise Choice Tutoring.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 At a Glance
+- 🎓 **Education:** B.S. in Computer Science, Minor in Mathematics (Expected May 2027)
+- 💡 **Interests:** Machine Learning, Mathematics, AI-driven applications, and Software Engineering.
+- 🏆 **Recent Highlight:** Developed "NextMove" at ShellHacks 2025, an AI-powered relocation assistant using Google’s ADK/A2A tools.
+
+---
+
+### 🛠 Technical Skills
+
+| Category | Tools & Languages |
+| **Languages** | Java, Python, C#, C++, C, JavaScript
+| **Frontend/Web** | React, Next.js, Tailwind CSS
+| **Backend/Cloud** | FastAPI, Python, Google ADK/A2A, TCP Socket Communication
+| **ML & Hardware** | Arduino, Raspberry Pi, EEG Data Preprocessing, KNN Classifiers
+| **Software/DevOps** | GitHub, WSL, IntelliJ, VS Code, Unity, Unreal Engine 5
+
+---
+
+### 🧪 Featured Projects
+
+#### 🧠 [NeuroPlay - BCI (Brainwave Controlled Vehicle)]
+*Collaborated on a real-time EEG-based robotic car.*
+- Developed a **KNN classifier** achieving ~70% accuracy in detecting focus states.
+- Integrated **Python-based ML inference** with **Arduino/Raspberry Pi** via TCP sockets for low-latency motor control.
+
+#### 🏠 [NextMove - AI Relocation Assistant]
+*Built during ShellHacks 2025.*
+- Leveraged **multi-agent systems** to match users with housing and jobs based on preferences.
+- Integrated **Gemini API, Google Maps, and LinkedIn API** to create a personalized relocation roadmap.
+
+#### 🚗 [Pyttstop Mobile App]
+- Developed a cross-platform app for roadside assistance using **MIT App Inventor**.
+- Integrated **Google Maps API** for real-time location tracking between users and mechanics.
+
+---
+
+### 💼 Professional Experience
+- **Programming Teaching Assistant @ FIU:** Guiding 100+ students through core programming concepts and assignments.
+- **Head Instructor @ Wise Choice Tutoring:** Leading a team of instructors and tutoring advanced Mathematics, Physics, and Programming.
+
+---
+
+*"Combining mathematical foundations with modern software engineering to build the future."*
