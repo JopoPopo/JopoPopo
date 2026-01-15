@@ -4,7 +4,7 @@ I am a **Computer Science** student at **Florida International University (Honor
 
 ---
 
-### 🚀 At a Glance
+### 🚀 Introduction
 - 🎓 **Education:** B.S. in Computer Science, Minor in Mathematics (Expected May 2027)
 - 💡 **Interests:** Machine Learning, Mathematics, AI-driven applications, and Software Engineering.
 - 🏆 **Recent Highlight:** Developed "NextMove" at ShellHacks 2025, an AI-powered relocation assistant using Google’s ADK/A2A tools.
