@@ -1,6 +1,6 @@
 # Hi, I'm Jonathan Power 👋
 
-I am a **Computer Science** student at **Florida International University (Honors College)** with a passion for building intelligent systems that bridge the gap between human intent and machine execution. Currently, I serve as a **Programming Teaching Assistant** at FIU and the **Head Instructor** at Wise Choice Tutoring.
+I am a **Computer Science** student at **Florida International University (Honors College)** with a passion for building intelligent systems that bridge the gap between human intent and machine execution. Currently, I serve as a **Data Engineering Intern** at Miami-Dade County Water and Sewer Department, and the **Head Instructor** at Wise Choice Tutoring.
 
 ---
 
