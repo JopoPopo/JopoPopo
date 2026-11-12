@@ -46,8 +46,9 @@ I am a **Computer Science** student at **Florida International University (Honor
 ---
 
 ### 💼 Professional Experience
-- **Programming Teaching Assistant @ FIU:** Guiding 100+ students through core programming concepts and assignments.
-- **Head Instructor @ Wise Choice Tutoring:** Leading a team of instructors and tutoring advanced Mathematics, Physics, and Programming.
+- **Machine Learning Engineering Intern @ Baptist Health (Break Through Tech Sprinternship)** *(May 2026 - June 2026)*: Optimized early clinical escalation workflows by developing time-windowed predictive XGBoost models for cardiogenic shock patients with >90% accuracy; architected a FastAPI backend and Flutter frontend for real-time risk probability delivery
+- **Programming Teaching Assistant @ FIU** *(January 2021 - Current)*: Guiding 100+ students through core programming concepts and assignments.
+- **Head Instructor @ Wise Choice Tutoring** *(January 2025 - January 2026)*: Leading a team of instructors and tutoring advanced Mathematics, Physics, and Programming.
 
 ---
 
