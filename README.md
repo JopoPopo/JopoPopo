@@ -24,6 +24,11 @@ I am a **Computer Science** student at **Florida International University (Honor
 
 ### 🧪 Featured Projects
 
+#### 📊 [Candogram - 3D Career Paths Map]
+*Developed during Break Through Tech AI Studio (Fall 2026).*
+- Utilizing **sentence-transformers** and **UMAP dimensionality reduction** to process job postings and embed career pathways into 3D space.
+- Building an interactive **Plotly 3D scatter plot** visualization allowing users to explore career progressions from entry-level positions to senior roles.
+
 #### 🧠 [NeuroPlay - BCI (Brainwave Controlled Vehicle)]
 *Collaborated on a real-time EEG-based robotic car.*
 - Developed a **KNN classifier** achieving ~70% accuracy in detecting focus states.
